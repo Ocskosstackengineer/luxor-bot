@@ -222,7 +222,17 @@
     65,
     72
    ],
-   "history_len": 1313
+   "history_len": 1313,
+   "draw_key": [
+    2026,
+    48
+   ],
+   "drawn": 49,
+   "hits": 14,
+   "control_hits": 14,
+   "kep_at": null,
+   "keret_at": null,
+   "tele_at": null
   }
  ],
  "update_offset": 138360615,
@@ -232,14 +242,14 @@
    "https://bet.szerencsejatek.hu/cmsfiles/luxor.csv": {
     "fail": 0,
     "alerted": false,
-    "last_ok": "2026-11-21T19:40",
-    "latest": "(2026, 46)"
+    "last_ok": "2026-11-28T19:40",
+    "latest": "(2026, 47)"
    },
    "https://bet.szerencsejatek.hu/jatekok/luxor/sorsolasok": {
     "fail": 0,
     "alerted": false,
-    "last_ok": "2026-11-21T19:40",
-    "latest": "(2026, 47)"
+    "last_ok": "2026-11-28T19:40",
+    "latest": "(2026, 48)"
    }
   },
   "mismatch_alerted": [],
