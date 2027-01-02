@@ -534,24 +534,102 @@
     67,
     74
    ],
-   "history_len": 1317
+   "history_len": 1317,
+   "draw_key": [
+    2026,
+    52
+   ],
+   "drawn": 42,
+   "hits": 12,
+   "control_hits": 13,
+   "kep_at": null,
+   "keret_at": null,
+   "tele_at": null
+  },
+  {
+   "made": "2027-01-02",
+   "for_draw": "2027-01-02",
+   "method": "kerules",
+   "cols": {
+    "L": [
+     8,
+     11,
+     12,
+     14
+    ],
+    "U": [
+     17,
+     20,
+     21,
+     27
+    ],
+    "X": [
+     34,
+     36,
+     42,
+     43
+    ],
+    "O": [
+     46,
+     48,
+     53,
+     54
+    ],
+    "R": [
+     65,
+     69,
+     70,
+     74
+    ]
+   },
+   "kep": [
+    20,
+    21,
+    34,
+    36,
+    46,
+    54
+   ],
+   "control": [
+    2,
+    6,
+    9,
+    14,
+    20,
+    22,
+    28,
+    30,
+    32,
+    35,
+    43,
+    45,
+    51,
+    53,
+    57,
+    60,
+    64,
+    65,
+    73,
+    74
+   ],
+   "history_len": 1318
   }
  ],
  "update_offset": 138360615,
- "last_tip_day": "2026-12-26",
+ "last_tip_day": "2027-01-02",
  "health": {
   "sources": {
    "https://bet.szerencsejatek.hu/cmsfiles/luxor.csv": {
     "fail": 0,
     "alerted": false,
-    "last_ok": "2026-12-27T10:01",
-    "latest": "(2026, 51)"
+    "last_ok": "2027-01-02T09:30",
+    "latest": "(2026, 52)"
    },
    "https://bet.szerencsejatek.hu/jatekok/luxor/sorsolasok": {
     "fail": 0,
     "alerted": false,
-    "last_ok": "2026-12-27T10:01",
-    "latest": "(2026, 51)"
+    "last_ok": "2027-01-02T09:30",
+    "latest": "(2026, 52)"
    }
   },
   "mismatch_alerted": [],
